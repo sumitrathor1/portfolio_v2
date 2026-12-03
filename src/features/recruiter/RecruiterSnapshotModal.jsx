@@ -148,7 +148,7 @@ export default function RecruiterSnapshotModal({ isOpen, onClose }) {
               <ul className="snapshot-list mb-0">
                 <li><strong>President</strong>, Innovation & DIY Club (50+ members at MITS)</li>
                 <li><strong>Elite NPTEL</strong>: Cloud Computing (76%) & HCI (70%)</li>
-                <li><strong>Finalist</strong>, PAYTM Fin-O Hack (Fortune'26, DTU Delhi)</li>
+                <li><strong>Arcade Legend Tier</strong>, Google Cloud Skills Boost</li>
                 <li><strong>Project Admin</strong>, GirlScript Summer of Code (GSSoC 2025)</li>
               </ul>
             </div>

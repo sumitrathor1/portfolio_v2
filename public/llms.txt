@@ -122,8 +122,6 @@ Sumit Rathor (also referenced as Sumit Rathore) is a Full Stack Software Enginee
 - **President — Innovation & DIY Club, MITS Gwalior** (Feb 2026 – Sep 2026): Led 50+ members, organized workshops, and architected club software portals.
 - **Arcade Legend Tier — Google Cloud Skills Boost** (Phase 1, 2025)
 - **NPTEL Elite Certifications (IIT Kharagpur, 2026)**: Cloud Computing (76%) & Design and Implementation of HCI (70%).
-- **Hackathons**: Fin-O Hack by PAYTM (DTU, 2026) & Devcation Delhi 2026 (GDG IGDTUW & IIT Delhi).
-- **Letter of Recommendation**: Commended by Dr. Manish Dixit (HOD, CSE, MITS Gwalior, May 2026).
 
 ---
 

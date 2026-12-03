@@ -363,9 +363,9 @@ export const chatbotKnowledge = [
       'honors',
       'what are his notable achievements'
     ],
-    keywords: ['achievements', 'awards', 'nptel', 'hackathon', 'paytm', 'gdg', 'cloud', 'lor', 'elite'],
+    keywords: ['achievements', 'awards', 'nptel', 'cloud', 'elite', 'gssoc', 'president'],
     answer:
-      "Here are a few milestones I'm proud of:\n• Elite NPTEL Certification in Cloud Computing (IIT Kharagpur, Score: 76%)\n• Elite NPTEL Certification in Human-Computer Interfaces (Score: 70%)\n• Participant, PAYTM Fin-O Hack at DTU (Fortune'26)\n• Participant, Devcation Delhi 2026 (GDG on Campus IGDTUW & IIT Delhi)\n• Google Cloud Skills Boost Arcade Legend Tier\n• Formal Letter of Recommendation from HoD, CSE, MITS Gwalior",
+      "Here are a few milestones I'm proud of:\n• Elite NPTEL Certification in Cloud Computing (IIT Kharagpur, Score: 76%)\n• Elite NPTEL Certification in Human-Computer Interfaces (Score: 70%)\n• Google Cloud Skills Boost Arcade Legend Tier\n• President, Innovation & DIY Club (MITS Gwalior)\n• Project Admin, GirlScript Summer of Code (GSSoC 2025)",
     suggestedFollowUps: ['drdo-internship', 'contact-how'],
     action: { label: 'View Verified Certificates', url: '#achievements' }
   },

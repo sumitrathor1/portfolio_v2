@@ -20,26 +20,6 @@ export const achievementsData = [
     "icon": "fa-solid fa-display"
   },
   {
-    "id": 3,
-    "title": "Fin-O Hack by PAYTM",
-    "organization": "Delhi Technological University (DTU), New Delhi",
-    "category": "National Hackathon",
-    "date": "2026",
-    "description": "Selected and participated in the national-level Fin-O Hack organized by PAYTM at Fortune'26, Delhi Technological University (DTU), collaborating on fintech prototypes.",
-    "certificate_url": null,
-    "icon": "fa-solid fa-trophy"
-  },
-  {
-    "id": 4,
-    "title": "Devcation Delhi 2026",
-    "organization": "GDG on Campus IGDTUW & IIT Delhi",
-    "category": "Hackathon & Innovation",
-    "date": "2026",
-    "description": "Participated in Devcation Delhi 2026 organized by Google Developer Groups on Campus IGDTUW and IIT Delhi, building solutions for community software engineering challenges.",
-    "certificate_url": null,
-    "icon": "fa-brands fa-google"
-  },
-  {
     "id": 5,
     "title": "President of Innovation & DIY Club",
     "organization": "Innovation & DIY Club · MITS Gwalior",
@@ -68,15 +48,5 @@ export const achievementsData = [
     "description": "Served as a Project Admin for GirlScript Summer of Code 2025, mentoring open-source contributors and reviewing pull requests for community repository workflows.",
     "certificate_url": "https://github.com/sachiva1/sachiva",
     "icon": "fa-brands fa-github"
-  },
-  {
-    "id": 8,
-    "title": "Letter of Recommendation (CSE HOD)",
-    "organization": "Dr. Manish Dixit, Head of Department, CSE · MITS Gwalior",
-    "category": "Academic Recognition",
-    "date": "May 2026",
-    "description": "Formally commended by the Head of Department for exceptional technical knowledge, practical project execution in full-stack systems & IoT, and proactive community leadership.",
-    "certificate_url": "/assets/files/certificates/LOR_Sumit_Rathor.pdf",
-    "icon": "fa-solid fa-award"
   }
 ];
