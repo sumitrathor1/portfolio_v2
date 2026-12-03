@@ -58,8 +58,6 @@ function generateHomepageHtml() {
   // Hero Section
   const heroHtml = `
     <section class="section hero-section container-xxl" id="hero" style="background-image: url('/assets/images/bg-dark.png')">
-      <div class="hero-glow hero-glow-left"></div>
-      <div class="hero-glow hero-glow-right"></div>
       <div class="content-shell">
         <div class="row align-items-center gy-5 position-relative">
           <div class="col-12 col-lg-6 hero-copy">

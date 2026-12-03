@@ -47,9 +47,6 @@ export default function HeroSection() {
       id="hero"
       style={{ backgroundImage: "url('/assets/images/bg-dark.png')" }}
     >
-      <div className="hero-glow hero-glow-left" />
-      <div className="hero-glow hero-glow-right" />
-
       <div className="content-shell">
         <div className="row align-items-center gy-5 position-relative">
           {/* LEFT CONTENT */}
